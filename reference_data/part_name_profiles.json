@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-24",
+  "provenance": "Project-authored category options, aliases, application estimates and bounded search scopes. Not a manufacturer product dataset. No copied images or paid standards. Official tariff candidates are retrieved and source-hash-checked at runtime.",
+  "limitations": "No universal automotive coverage. Material, manufacture and application estimates are not verified product specifications. Locally loaded tariff database currentness remains partial.",
+  "profiles": [
+    {
+      "name": "Hexagonal nut",
+      "family": "Fasteners",
+      "aliases": [
+        "hex nut",
+        "hexagon nut",
+        "hex nuts",
+        "hexagonal nuts"
+      ],
+      "subtypes": [
+        "regular hexagon nut",
+        "thin or jam nut",
+        "lock nut"
+      ],
+      "application": "Likely use: securing threaded mechanical joints",
+      "tariff_search_prefixes": [
+        "731816"
+      ],
+      "sources": [
+        "https://www.trfastenings.com/knowledge-base/materials"
+      ]
+    },
+    {
+      "name": "Bolt",
+      "family": "Fasteners",
+      "aliases": [
+        "Bolts"
+      ],
+      "subtypes": [
+        "hexagon-head bolt",
+        "socket-head bolt",
+        "round-head carriage bolt"
+      ],
+      "application": "Likely use: fastening mechanical assemblies",
+      "tariff_search_prefixes": [
+        "731815",
+        "731813"
+      ],
+      "sources": [
+        "https://www.trfastenings.com/knowledge-base/materials"
+      ]
+    },
+    {
+      "name": "Screw",
+      "family": "Fasteners",
+      "aliases": [
+        "Screws"
+      ],
+      "subtypes": [
+        "machine screw",
+        "self-tapping screw",
+        "wood screw"
+      ],
+      "application": "Likely use: fastening components; mating material depends on screw type",
+      "tariff_search_prefixes": [
+        "731812",
+        "731814",
+        "731815"
+      ],
+      "sources": [
+        "https://www.trfastenings.com/knowledge-base/materials"
+      ]
+    },
+    {
+      "name": "Washer",
+      "family": "Fasteners",
+      "aliases": [
+        "Washers"
+      ],
+      "subtypes": [
+        "plain flat washer",
+        "split spring washer",
+        "toothed lock washer"
+      ],
+      "application": "Likely use: distributing fastener loads or providing spacing",
+      "tariff_search_prefixes": [
+        "731821",
+        "731822"
+      ],
+      "sources": [
+        "https://www.trfastenings.com/knowledge-base/materials"
+      ]
+    },
+    {
+      "name": "Rivet",
+      "family": "Fasteners",
+      "aliases": [
+        "Rivets"
+      ],
+      "subtypes": [
+        "Rivet \u2014 precise subtype requires review"
+      ],
+      "application": "Permanently joining components",
+      "tariff_search_prefixes": [
+        "731823"
+      ],
+      "sources": [
+        "https://www.trfastenings.com/knowledge-base/materials"
+      ]
+    },
+    {
+      "name": "Bearing",
+      "family": "Bearings and bearing parts",
+      "aliases": [
+        "ball bearing",
+        "bearings"
+      ],
+      "subtypes": [
+        "ball bearing",
+        "tapered roller bearing",
+        "plain sleeve bearing"
+      ],
+      "application": "Likely use: supporting relative motion and reducing friction",
+      "tariff_search_prefixes": [
+        "848210",
+        "848220",
+        "848230",
+        "848240",
+        "848250"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Bearing ring",
+      "family": "Bearings and bearing parts",
+      "aliases": [
+        "Bearing rings"
+      ],
+      "subtypes": [
+        "inner ring",
+        "outer ring"
+      ],
+      "application": "Providing bearing raceways",
+      "tariff_search_prefixes": [
+        "848299"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Bearing cage",
+      "family": "Bearings and bearing parts",
+      "aliases": [
+        "Bearing cages"
+      ],
+      "subtypes": [
+        "pressed cage",
+        "machined cage",
+        "polymer cage"
+      ],
+      "application": "Separating and guiding rolling elements",
+      "tariff_search_prefixes": [
+        "848299"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Gear",
+      "family": "Gears, shafts and couplings",
+      "aliases": [
+        "Gears"
+      ],
+      "subtypes": [
+        "spur gear",
+        "helical gear",
+        "bevel gear",
+        "worm gear"
+      ],
+      "application": "Likely use: transmitting rotary motion and torque",
+      "tariff_search_prefixes": [
+        "848340",
+        "848390"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Shaft",
+      "family": "Gears, shafts and couplings",
+      "aliases": [
+        "Shafts"
+      ],
+      "subtypes": [
+        "plain cylindrical shaft",
+        "splined shaft"
+      ],
+      "application": "Likely use: supporting rotating parts or transmitting torque",
+      "tariff_search_prefixes": [
+        "848310"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Coupling",
+      "family": "Gears, shafts and couplings",
+      "aliases": [
+        "Couplings"
+      ],
+      "subtypes": [
+        "rigid coupling",
+        "flexible coupling"
+      ],
+      "application": "Connecting rotating shafts",
+      "tariff_search_prefixes": [
+        "848360"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Spring",
+      "family": "Springs",
+      "aliases": [
+        "Springs"
+      ],
+      "subtypes": [
+        "helical compression spring",
+        "helical extension spring",
+        "torsion spring"
+      ],
+      "application": "Likely use: storing elastic energy, return force or load support",
+      "tariff_search_prefixes": [
+        "732020",
+        "732010",
+        "732090"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Leaf spring",
+      "family": "Springs",
+      "aliases": [
+        "Leaf springs"
+      ],
+      "subtypes": [
+        "single-leaf spring",
+        "multi-leaf spring"
+      ],
+      "application": "Supporting loads in suspension or other elastic mechanisms",
+      "tariff_search_prefixes": [
+        "732010"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Connecting rod",
+      "family": "Forgings",
+      "aliases": [
+        "Connecting rods"
+      ],
+      "subtypes": [
+        "engine connecting rod",
+        "other linkage rod"
+      ],
+      "application": "Transmitting force through a crank or linkage",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Crankshaft",
+      "family": "Forgings",
+      "aliases": [
+        "Crankshafts"
+      ],
+      "subtypes": [
+        "engine crankshaft",
+        "other crank mechanism"
+      ],
+      "application": "Converting reciprocating and rotary motion",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Yoke",
+      "family": "Forgings",
+      "aliases": [
+        "Yokes"
+      ],
+      "subtypes": [
+        "universal-joint yoke",
+        "other fork linkage"
+      ],
+      "application": "Connecting a forked linkage or universal joint",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Flange",
+      "family": "Forgings",
+      "aliases": [
+        "Flanges"
+      ],
+      "subtypes": [
+        "pipe flange",
+        "shaft or machine flange"
+      ],
+      "application": "Connecting pipework or mechanical assemblies",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Hub",
+      "family": "Forgings",
+      "aliases": [
+        "Hubs"
+      ],
+      "subtypes": [
+        "wheel hub",
+        "shaft or machine hub"
+      ],
+      "application": "Mounting a wheel or rotating component",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Clamp",
+      "family": "Stampings and sheet-metal components",
+      "aliases": [
+        "Clamps"
+      ],
+      "subtypes": [
+        "band clamp",
+        "C-clamp",
+        "pipe clamp"
+      ],
+      "application": "Likely use: holding or securing components",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Bracket",
+      "family": "Stampings and sheet-metal components",
+      "aliases": [
+        "Brackets"
+      ],
+      "subtypes": [
+        "bent-sheet bracket",
+        "cast or machined bracket"
+      ],
+      "application": "Supporting or attaching another component",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Sheet-metal housing",
+      "family": "Stampings and sheet-metal components",
+      "aliases": [
+        "Sheet-metal housings"
+      ],
+      "subtypes": [
+        "formed enclosure",
+        "assembled sheet housing"
+      ],
+      "application": "Enclosing or protecting an assembly",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Casting",
+      "family": "Steel castings",
+      "aliases": [
+        "Castings"
+      ],
+      "subtypes": [
+        "steel casting",
+        "cast-iron article"
+      ],
+      "application": "Structural or machine component, depending on finished function",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Bushing",
+      "family": "Machined and turned components",
+      "aliases": [
+        "bush",
+        "bushes"
+      ],
+      "subtypes": [
+        "plain cylindrical sleeve bushing",
+        "flanged sleeve bushing"
+      ],
+      "application": "Likely use: guiding or supporting shafts; exact function requires specifications",
+      "tariff_search_prefixes": [
+        "848330"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Pin",
+      "family": "Machined and turned components",
+      "aliases": [
+        "Pins"
+      ],
+      "subtypes": [
+        "dowel pin",
+        "clevis pin",
+        "retaining pin"
+      ],
+      "application": "Locating, pivoting or retaining components",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Sleeve",
+      "family": "Machined and turned components",
+      "aliases": [
+        "Sleeves"
+      ],
+      "subtypes": [
+        "plain sleeve",
+        "flanged sleeve"
+      ],
+      "application": "Spacing, guiding or protecting mating components",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Spacer",
+      "family": "Machined and turned components",
+      "aliases": [
+        "Spacers"
+      ],
+      "subtypes": [
+        "tubular spacer",
+        "solid spacer"
+      ],
+      "application": "Maintaining separation between components",
+      "tariff_search_prefixes": [],
+      "sources": []
+    },
+    {
+      "name": "Pipe",
+      "family": "Tubes, pipes and fittings",
+      "aliases": [
+        "Pipes"
+      ],
+      "subtypes": [
+        "seamless pipe",
+        "welded pipe"
+      ],
+      "application": "Conveying fluid or providing tubular structure",
+      "tariff_search_prefixes": [
+        "7304",
+        "7306"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Pipe elbow",
+      "family": "Tubes, pipes and fittings",
+      "aliases": [
+        "pipe elbows"
+      ],
+      "subtypes": [
+        "threaded elbow",
+        "butt-weld elbow"
+      ],
+      "application": "Changing direction of pipework",
+      "tariff_search_prefixes": [
+        "7307"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Pipe tee",
+      "family": "Tubes, pipes and fittings",
+      "aliases": [
+        "Pipe tees"
+      ],
+      "subtypes": [
+        "threaded tee",
+        "welded tee"
+      ],
+      "application": "Branching pipework",
+      "tariff_search_prefixes": [
+        "7307"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Pipe fitting",
+      "family": "Tubes, pipes and fittings",
+      "aliases": [
+        "Pipe fittings"
+      ],
+      "subtypes": [
+        "union",
+        "reducer",
+        "other connector"
+      ],
+      "application": "Joining or adapting pipework",
+      "tariff_search_prefixes": [
+        "7307"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Roller chain",
+      "family": "Chains and sprockets",
+      "aliases": [
+        "Roller chains"
+      ],
+      "subtypes": [
+        "single-strand chain",
+        "multi-strand chain"
+      ],
+      "application": "Transmitting motion between sprockets",
+      "tariff_search_prefixes": [
+        "731511"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Sprocket",
+      "family": "Chains and sprockets",
+      "aliases": [
+        "Sprockets"
+      ],
+      "subtypes": [
+        "chain sprocket",
+        "other toothed transmission wheel"
+      ],
+      "application": "Engaging a chain to transmit motion",
+      "tariff_search_prefixes": [
+        "848390"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Valve",
+      "family": "Valve and pump parts",
+      "aliases": [
+        "Valves"
+      ],
+      "subtypes": [
+        "check valve",
+        "control valve",
+        "shut-off valve"
+      ],
+      "application": "Controlling fluid flow",
+      "tariff_search_prefixes": [
+        "8481"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Pump impeller",
+      "family": "Valve and pump parts",
+      "aliases": [
+        "Pump impellers"
+      ],
+      "subtypes": [
+        "open impeller",
+        "closed impeller"
+      ],
+      "application": "Transferring energy to fluid",
+      "tariff_search_prefixes": [
+        "841391"
+      ],
+      "sources": []
+    },
+    {
+      "name": "Pump housing",
+      "family": "Valve and pump parts",
+      "aliases": [
+        "Pump housings"
+      ],
+      "subtypes": [
+        "volute housing",
+        "other pump casing"
+      ],
+      "application": "Containing fluid around a pump mechanism",
+      "tariff_search_prefixes": [
+        "841391"
+      ],
+      "sources": []
+    }
+  ]
+}

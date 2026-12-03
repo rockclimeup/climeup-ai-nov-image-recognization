@@ -1,0 +1,4 @@
+# Optional reference-data rebuild tools; application inference does not need pypdf.
+pypdf==6.21.4
+requests==2.34.2
+truststore==0.10.5

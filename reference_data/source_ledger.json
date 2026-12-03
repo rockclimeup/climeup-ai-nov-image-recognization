@@ -1,0 +1,172 @@
+{
+  "tariff_baseline_2023": {
+    "id": "tariff_baseline_2023",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/8774/1/a197551.pdf",
+    "path": "reference_data/sources/tariff_baseline_2023.pdf",
+    "sha256": "27c0ab1de07b956552328f559a3e074a53309d278df545f42c6e52872168d7e1",
+    "retrieved_at": "2026-11-23T15:46:35.966767+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.541507+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "finance_act_2026": {
+    "id": "finance_act_2026",
+    "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+    "path": "reference_data/sources/finance_act_2026.pdf",
+    "sha256": "f01136356e61b2534328153941a68f13afd06fe8587d347757c89101d9cc564f",
+    "retrieved_at": "2026-11-23T15:46:35.972701+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.548461+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "budget_2026_changes": {
+    "id": "budget_2026_changes",
+    "url": "https://www.indiabudget.gov.in/doc/cen/dojstru1.pdf",
+    "path": "reference_data/sources/budget_2026_changes.pdf",
+    "sha256": "e12ea9e57ae214a8ee2e5e5c246af5d5015e3f6c35a49d6c6bf295aa3e5a6c23",
+    "retrieved_at": "2026-11-23T15:46:35.978825+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.552685+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_principal_09_2025": {
+    "id": "igst_principal_09_2025",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITR0918925.pdf",
+    "path": "reference_data/sources/igst_principal_09_2025.pdf",
+    "sha256": "89a4fbb270bfce019335d8b7836d76768d5c37c594edbe1246981527f8732983",
+    "retrieved_at": "2026-11-23T15:46:35.981724+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.554771+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_corrigendum_09_2025": {
+    "id": "igst_corrigendum_09_2025",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITRcorr091992025.pdf",
+    "path": "reference_data/sources/igst_corrigendum_09_2025.pdf",
+    "sha256": "2aed7d1024e4530116449f098e196540ddbd7b756083ce40a4602be6ab844364",
+    "retrieved_at": "2026-11-23T15:46:35.983045+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.556127+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_amendment_19_2025": {
+    "id": "igst_amendment_19_2025",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITR1902012026.pdf",
+    "path": "reference_data/sources/igst_amendment_19_2025.pdf",
+    "sha256": "ad4e896375e34a2ba1ee3dc5ac28312236e91688a0cffa25f3de60df5004c5bc",
+    "retrieved_at": "2026-11-23T15:46:35.984645+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.558994+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_amendment_01_2026": {
+    "id": "igst_amendment_01_2026",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITR014426.pdf",
+    "path": "reference_data/sources/igst_amendment_01_2026.pdf",
+    "sha256": "c4728155adeded6f9ad5b3974740db349e05069a3d6f31e2ce09c565bb5107e9",
+    "retrieved_at": "2026-11-23T15:46:35.985884+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.560619+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_corrigendum_01_2026": {
+    "id": "igst_corrigendum_01_2026",
+    "url": "https://egazette.gov.in/WriteReadData/2026/272279.pdf",
+    "path": "reference_data/sources/igst_corrigendum_01_2026.pdf",
+    "sha256": "e4de7df372f7aedef92207cdf5f2279152347ba0a353969c078c134e12d287ef",
+    "retrieved_at": "2026-11-23T15:46:35.988388+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.563205+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_amendment_02_2026": {
+    "id": "igst_amendment_02_2026",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITR0231126.pdf",
+    "path": "reference_data/sources/igst_amendment_02_2026.pdf",
+    "sha256": "9c683885fa60abb7186c4be5223e849d28abf04630c36ac2ac2ba936ed705bf8",
+    "retrieved_at": "2026-11-23T15:46:35.990170+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.564853+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_exemptions_10_2025": {
+    "id": "igst_exemptions_10_2025",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITR1018925.pdf",
+    "path": "reference_data/sources/igst_exemptions_10_2025.pdf",
+    "sha256": "f74d7a215aeed7d5c7a9bebd8acd38a22f93ca601b9f42843a6dd91d95fbe54b",
+    "retrieved_at": "2026-11-23T15:46:35.991716+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.566642+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "igst_exemptions_amendment_03_2026": {
+    "id": "igst_exemptions_amendment_03_2026",
+    "url": "https://gst.karnataka.gov.in/Documents/General/ITR0331126.pdf",
+    "path": "reference_data/sources/igst_exemptions_amendment_03_2026.pdf",
+    "sha256": "bb25b7f2629a1b4f30676ddbcf2d565788a35e728bb7287101a45c0ab38f9d2d",
+    "retrieved_at": "2026-11-23T15:55:36.019554+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:22.567998+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "cbic_chapter_73_2025": {
+    "id": "cbic_chapter_73_2025",
+    "url": "https://www.cbic.gov.in/content/pdf/CONTENTREPO/Customs/Tariff/Tariff(ason30.06.2024)/CUSTOMS_TARIFF_VOL-I/chap-73.pdf",
+    "path": "reference_data/sources/cbic_chapter_73_2025.pdf",
+    "sha256": "f21a14313285a8657585b9085d332c21c42f2dccfac48078be47b56e60ebb793",
+    "retrieved_at": "2026-11-23T15:46:38.297848+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:24.162886+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "cbic_chapter_84_2025": {
+    "id": "cbic_chapter_84_2025",
+    "url": "https://www.cbic.gov.in/content/pdf/CONTENTREPO/Customs/Tariff/Tariff(ason30.06.2024)/CUSTOMS_TARIFF_VOL-I/chap-84.pdf",
+    "path": "reference_data/sources/cbic_chapter_84_2025.pdf",
+    "sha256": "70946f6f0067917ef3a07fe1f49b32e60e3105a5c7f92b33b86ada7322a9e26d",
+    "retrieved_at": "2026-11-23T15:46:39.325303+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:24.166293+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "cbic_chapter_87_2025": {
+    "id": "cbic_chapter_87_2025",
+    "url": "https://www.cbic.gov.in/content/pdf/CONTENTREPO/Customs/Tariff/Tariff(ason30.06.2024)/CUSTOMS_TARIFF_VOL-I/chap-87.pdf",
+    "path": "reference_data/sources/cbic_chapter_87_2025.pdf",
+    "sha256": "45d06b5c399b22b7b929b1668a88047ce684b948d55ffbcb00aaadb0adde511a",
+    "retrieved_at": "2026-11-23T15:46:40.293428+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:25.009937+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "cbic_general_notes_2025": {
+    "id": "cbic_general_notes_2025",
+    "url": "https://www.cbic.gov.in/content/pdf/CONTENTREPO/Customs/Tariff/Tariff(ason30.06.2025)/CUSTOMS_TARIFF_VOL-I/General-Notes.pdf",
+    "path": "reference_data/sources/cbic_general_notes_2025.pdf",
+    "sha256": "0821f495f9a8687dbd4a18eb3e0d9ae89566752b4c4942599abce529bf244353",
+    "retrieved_at": "2026-11-23T15:46:41.171506+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:25.012465+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "cbic_chapter_72_2025": {
+    "id": "cbic_chapter_72_2025",
+    "url": "https://www.cbic.gov.in/content/pdf/CONTENTREPO/Customs/Tariff/Tariff(ason30.06.2024)/CUSTOMS_TARIFF_VOL-I/chap-72.pdf",
+    "path": "reference_data/sources/cbic_chapter_72_2025.pdf",
+    "sha256": "5a2b0f3f17a229f2f3c03c7b145715da84dd9ab5a897e5a2060379b760a35112",
+    "retrieved_at": "2026-11-23T16:01:24.158753+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:24.158789+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  },
+  "cbic_chapter_86_2025": {
+    "id": "cbic_chapter_86_2025",
+    "url": "https://www.cbic.gov.in/content/pdf/CONTENTREPO/Customs/Tariff/Tariff(ason30.06.2024)/CUSTOMS_TARIFF_VOL-I/chap-86.pdf",
+    "path": "reference_data/sources/cbic_chapter_86_2025.pdf",
+    "sha256": "f75839b1946467b5fdf48c8c3d1e8fe9d8d8e9662d5925158e018aaf8fb749da",
+    "retrieved_at": "2026-11-23T16:01:25.005981+00:00",
+    "local_hash_checked_at": "2026-11-23T16:01:25.006012+00:00",
+    "status": "downloaded; semantic review recorded separately",
+    "tls_verification": true
+  }
+}

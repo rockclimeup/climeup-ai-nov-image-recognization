@@ -1,0 +1,48 @@
+UNMARKED PART / NAME-BASED REFERENCE LOOKUP
+24 November 2026
+
+Normal workflow: upload photograph -> existing detection/classification/OCR ->
+exact catalogue matching when possible -> category reference lookup -> existing
+technical HSN rules -> eight-column Excel with numbered-image links.
+
+Name lookup works without a visible part number. It adds possible subcategories,
+application estimates and source-checked eight-digit HSN alternatives from the
+existing local tariff database. The material and manufacturing estimates remain
+explicitly labelled as assumptions. Exact catalogue and reviewed technical facts
+take precedence; name lookup cannot prove an alloy, size, finish or function.
+Alternatives appear in the existing HSN justification and description fields.
+No additional Excel columns or worksheets, and no BOM.
+
+Data used: existing 1,554-item scoped official tariff database, existing 14 exact
+manufacturer catalogue records, existing 18 technical classification rules, and
+35 new project-authored category profiles in reference_data/part_name_profiles.json.
+No TecDoc subscription, private IMDS access, new models or paid standards were
+obtained. No claim of access to a universal manufacturer or automotive dataset.
+New profiles contain authored aliases, subtype options, application estimates and
+bounded tariff search scopes. They do not copy manufacturer images or ISO text.
+Manufacturer-source material links are references, not a grant of redistribution rights.
+
+All 35 current recognition categories have descriptive profiles. Categories whose
+function/construction is insufficient for a defensible search scope return no
+eight-digit alternatives rather than inventing one. Lookup displays up to six
+source-validated candidates and states when additional scoped candidates exist.
+These are alternatives, not verified classifications. Exact GST remains pending
+unless the existing technical evidence rules support a conditional rate reference.
+
+Currency and coverage: tariff chapters 73/84/87 only; selected 2026 amendments
+applied, complete current consolidation NOT established. See REFERENCE_DATABASE_SETUP.txt.
+No new recognition accuracy claim. Classifier and detector scores must still be
+strictly greater than 50%; category lookup does not bypass or increase scores.
+
+Commands:
+.\.venv\Scripts\python.exe steel_product_app.py
+.\.venv\Scripts\python.exe reference_cli.py name "hex nut"
+.\.venv\Scripts\python.exe reference_cli.py name "Bearing"
+.\.venv\Scripts\python.exe build_part_name_profiles.py
+.\.venv\Scripts\python.exe verify_name_lookup_workflow.py
+
+Evidence: outputs/part_name_lookup/tests.json and workflow.json.
+unmarked_fixture.xlsx explicitly uses a supplied category/score and no OCR input;
+it tests integration, not image-model accuracy. Any actual_photo.xlsx is produced
+only if an actual model prediction passes the score policy. The actual outcome,
+including rejections, is recorded separately in workflow.json.

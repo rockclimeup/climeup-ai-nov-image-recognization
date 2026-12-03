@@ -1,0 +1,63 @@
+TARIFF / RULES / MANUFACTURER REFERENCE DATABASE
+Updated 23 November 2026. Existing application, CPU models and eight-column report preserved. NO BOM.
+
+WHAT IS IMPLEMENTED
+- reference_data/classification.sqlite3: read-only runtime database.
+- 1,554 active tariff items imported for chapters73,84,87 from the latest CBIC published tariff index.
+- 36 replacement rows from Finance Act2026 Fourth Schedule pp115-116 applied from1May2026; 18 superseded rows retained in tariff_history.
+- 18 explicit technical-fact rules, with required facts and nearest alternative explanations.
+- Five legal-note records: GRI1/6, SectionXV general-use parts, SectionXVI machinery-parts priority, SectionXVII vehicle-parts exclusions.
+- Six standard IGST heading references, principal09/2025 plus listed amendments/corrigenda through November2026.
+- Exemption principal10/2025 and amendment03/2026 retained as review evidence; exemptions are NOT automatically resolved.
+- 14 exact catalogue records: 11 SKF,2 NSK,1 SNR. Facts include documented bearing construction and dimensions.
+- Conditional shared-designation lookup for6203/6204 when manufacturer is unconfirmed, only if multiple manufacturer references agree.
+- Exact manufacturer matches require a high-confidence brand and complete listed designation. No fuzzy digit substitutions, cross-brand guesses or silently dropped prefixes/suffixes.
+- Missing technical facts become specific review requirements inside the existing report fields.
+- Source hashes are checked before evidence is used. GST heading references become unavailable after30days without a rebuild/check.
+
+IMPORTANT CURRENCY BOUNDARY
+This is a scoped database checked in November2026, NOT a certified complete current Indian tariff consolidation.
+CBIC's latest published index is labelled30June2025 but links these chapter files from30June2024 paths.
+The specified Finance Act2026 nomenclature replacements were applied. All Finance2024/2025 changes,
+all subsequent legislation/rulings and every product-specific exemption have NOT been exhaustively reconciled.
+Basic customs duty rates in retained raw source blocks are historical evidence, not a current import-duty calculator.
+The application never turns mere code membership or OCR identity into fully verified legal/product applicability.
+
+NORMAL USE (OFFLINE)
+.\.venv\Scripts\python.exe steel_product_app.py
+Upload your photograph normally. OCR/catalogue lookup/rule evaluation happen automatically.
+The final report remains exactly8 columns, one Product_Classification sheet, no BOM.
+Current eight columns are unchanged: Item No. and Image Location; Product Family and Name; Description;
+Manufacturing Route; Raw Material; HSN Code; Confidence; Source.
+
+INSPECT WITHOUT LOADING AI MODELS
+.\.venv\Scripts\python.exe reference_cli.py status
+.\.venv\Scripts\python.exe reference_cli.py code 84821020
+.\.venv\Scripts\python.exe reference_cli.py part SKF 6203
+.\.venv\Scripts\python.exe reference_cli.py part SKF 6212
+
+REBUILD / REFRESH (EXPLICIT NETWORK ACTION)
+.\.venv\Scripts\python.exe -m pip install -r requirements_reference_tools.txt
+.\.venv\Scripts\python.exe fetch_reference_sources.py --refresh
+.\.venv\Scripts\python.exe extract_reference_pdfs.py
+.\.venv\Scripts\python.exe refresh_catalogue.py
+.\.venv\Scripts\python.exe build_reference_database.py
+.\.venv\Scripts\python.exe check_environment.py
+Inspect fetch failures and source/currency scope before treating a refresh as successful.
+Build is atomic; a failed build preserves the previous database. Existing source snapshots survive failed downloads.
+Windows system trust certificates are used with TLS verification enabled. HTML shells are not accepted as PDFs.
+Optional source extraction can also use the Codex bundled Python with pypdf; no new runtime model is required.
+
+EXTENDING COVERAGE
+Add exact manufacturer products with cited factual specifications and their source evidence to manufacturer_catalogue.json.
+Add reviewed conditions to classification_rules.json. Rebuild and add tests for boundary values, exclusions and missing facts.
+Only source-backed facts or explicitly reviewed technical specifications may satisfy a rule. Colour and model-only grade estimates do not.
+Full supplier images/catalogue HTML snapshots are retained for local audit; no general redistribution licence for manufacturer assets is asserted.
+NSK/SNR factual records include manually reviewed primary-page facts where automated retrieval failed; the method is recorded, never represented as an HTTP download success.
+
+TESTS / EVIDENCE
+.\.venv\Scripts\python.exe -m unittest test_product_pipeline test_detection_pipeline test_report_schema test_image_enrichment test_ui_automation test_acceptance test_evaluation_metrics test_arbitrary_input test_tariff_catalogue -v
+.\.venv\Scripts\python.exe verify_tariff_catalogue_workflow.py
+Evidence: outputs/tariff_catalogue_update/.
+The real RKW6203 photo can yield84821020 conditionally from shared17mm-bore references. It is not relabelled SKF/NSK.
+Manufacturer identity, actual dimensions/authenticity and final applicability remain unverified unless separately established.

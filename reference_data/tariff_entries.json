@@ -1,0 +1,174 @@
+{
+  "local_document": "outputs/acceptance_audit/official_sources/customs_tariff_reference.pdf",
+  "document_sha256": "0a328a01d666619966039d5907a4d4c79643669efc88cfcf70f4462d3be0f673",
+  "entries": {
+    "73181400": {
+      "description": "Self-tapping screws",
+      "pdf_page": 830,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 54,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "73181500": {
+      "description": "Other screws and bolts, whether or not with their nuts or washers",
+      "pdf_page": 830,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 54,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "73181600": {
+      "description": "Nuts",
+      "pdf_page": 830,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 54,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "73182100": {
+      "description": "Spring washers and other lock washers",
+      "pdf_page": 830,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 54,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "73182200": {
+      "description": "Other washers",
+      "pdf_page": 830,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 54,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "73182300": {
+      "description": "Rivets",
+      "pdf_page": 830,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 54,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "73202000": {
+      "description": "Helical springs",
+      "pdf_page": 831,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 55,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "84821020": {
+      "description": "Other ball bearing (radial type) of bore diameter not exceeding 50 mm",
+      "pdf_page": 961,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 65,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "84831099": {
+      "description": "Other transmission shafts and cranks",
+      "pdf_page": 963,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 65,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "84833000": {
+      "description": "Bearing housings, not incorporating ball or roller bearings; plain shaft bearings",
+      "pdf_page": 963,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 65,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "84834000": {
+      "description": "Gears and gearing, other than toothed wheels, chain sprockets and other transmission elements presented separately; ball or roller screws; gear boxes and other speed changers, including torque converters",
+      "pdf_page": 963,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 65,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    },
+    "84839000": {
+      "description": "Toothed wheels, chain sprockets and other transmission elements presented separately; parts",
+      "pdf_page": 963,
+      "source": "https://www.thc.nic.in/Central%20Governmental%20Acts/Customs%20Tariff%20Act,%201975.pdf",
+      "edition_scope": "Historical edition includes 2018 amendments; current 2026 consolidation NOT established",
+      "gst_evidence": {
+        "source": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+        "notification": "09/2025 Integrated Tax (Rate), 17 September 2025",
+        "schedule": "II",
+        "igst_rate": "18%",
+        "pdf_page": 65,
+        "scope": "Entry evidence only; current amendments and applicability unresolved"
+      }
+    }
+  }
+}

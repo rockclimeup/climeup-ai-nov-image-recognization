@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "brand": "SKF",
+      "part": "6203",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 17.0,
+        "outside_diameter_mm": 40.0,
+        "width_mm": 12.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6203",
+      "source_path": "reference_data/catalogue_sources/SKF_6203.html",
+      "source_sha256": "33f187d44e3a19eff11a06f92235af06c5e8af2534fba3d6dfc528c9aee7ac23",
+      "checked_at": "2026-11-23T15:46:48.104352+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6204",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 20.0,
+        "outside_diameter_mm": 47.0,
+        "width_mm": 14.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6204",
+      "source_path": "reference_data/catalogue_sources/SKF_6204.html",
+      "source_sha256": "240cc1cd067692ea7478d2685d35637ac571b026b34b0a00a91758e75818b719",
+      "checked_at": "2026-11-23T15:46:49.310597+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6205",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 25.0,
+        "outside_diameter_mm": 52.0,
+        "width_mm": 15.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6205",
+      "source_path": "reference_data/catalogue_sources/SKF_6205.html",
+      "source_sha256": "7d65b094ec0f339358eb5fd527b0b8461ceb91442d434ec447049577fbb32d20",
+      "checked_at": "2026-11-23T15:46:50.516930+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6212",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 60.0,
+        "outside_diameter_mm": 110.0,
+        "width_mm": 22.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6212",
+      "source_path": "reference_data/catalogue_sources/SKF_6212.html",
+      "source_sha256": "47d4824beaa21bf67bb8a093385abcd74dd12ee9b98c9f6e3429a6a68ca23ec4",
+      "checked_at": "2026-11-23T15:46:51.696236+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6020",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 100.0,
+        "outside_diameter_mm": 150.0,
+        "width_mm": 24.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6020",
+      "source_path": "reference_data/catalogue_sources/SKF_6020.html",
+      "source_sha256": "f8c0d6a28d30ae325589a3eab81af05d4860ce0337680954326f06d7229df501",
+      "checked_at": "2026-11-23T15:46:52.868451+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6021",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 105.0,
+        "outside_diameter_mm": 160.0,
+        "width_mm": 26.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6021",
+      "source_path": "reference_data/catalogue_sources/SKF_6021.html",
+      "source_sha256": "f98d4adcdbafa02297b8309b3eb3dfb57fe7808d660c7d3c01df6c1c9a836f2a",
+      "checked_at": "2026-11-23T15:46:54.080993+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6000",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 10.0,
+        "outside_diameter_mm": 26.0,
+        "width_mm": 8.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6000",
+      "source_path": "reference_data/catalogue_sources/SKF_6000.html",
+      "source_sha256": "c744e5c4d230a6ec6c73de883be8f3417907ffae57816744e2c351576ab364a2",
+      "checked_at": "2026-11-23T15:46:55.332972+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6001",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 12.0,
+        "outside_diameter_mm": 28.0,
+        "width_mm": 8.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6001",
+      "source_path": "reference_data/catalogue_sources/SKF_6001.html",
+      "source_sha256": "f7c56c8409c7c8361adb6e960db27e60eb10a34b8e3813e7ef8a9903844ce0a4",
+      "checked_at": "2026-11-23T15:46:56.629272+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6002",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 15.0,
+        "outside_diameter_mm": 32.0,
+        "width_mm": 9.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6002",
+      "source_path": "reference_data/catalogue_sources/SKF_6002.html",
+      "source_sha256": "fc90f4705043d8acbb031b969fdf2757f7afc3bc867ded8d72b6941db1ef9a75",
+      "checked_at": "2026-11-23T15:46:57.952420+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6003",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 17.0,
+        "outside_diameter_mm": 35.0,
+        "width_mm": 10.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6003",
+      "source_path": "reference_data/catalogue_sources/SKF_6003.html",
+      "source_sha256": "a25ae84822e2eccca8776f4f5a469cfe0135d73e82dde88d2999d8f98ee95d51",
+      "checked_at": "2026-11-23T15:46:59.266563+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "SKF",
+      "part": "6303",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "bore_mm": 17.0,
+        "outside_diameter_mm": 47.0,
+        "width_mm": 14.0,
+        "material": "Bearing steel",
+        "adapter": false
+      },
+      "source": "https://www.emarketplace.in.skf.com/deep-groove-ball-bearing/6303",
+      "source_path": "reference_data/catalogue_sources/SKF_6303.html",
+      "source_sha256": "2473a569a562684b56584e8390956a0e31b7693647569eb119a0ec525912c964",
+      "checked_at": "2026-11-23T15:47:00.540436+00:00",
+      "scope": "Exact manufacturer designation reference; photograph authenticity and tariff applicability require checks",
+      "licence": "Manufacturer facts cited with attribution; no rights to republish product images or full catalogue asserted"
+    },
+    {
+      "brand": "NSK",
+      "part": "6203",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "adapter": false,
+        "bore_mm": 17,
+        "outside_diameter_mm": 40,
+        "width_mm": 12
+      },
+      "source": "https://www.nsk.com/my-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6203-apn.html",
+      "source_path": "reference_data/catalogue_sources/NSK_6203_reviewed_facts.txt",
+      "source_sha256": "ade39e2b2d86467db675d1dbd6763c422d04c5947511da299b880a6cd64ef4f2",
+      "checked_at": "2026-11-23",
+      "scope": "Exact manufacturer reference facts; physical identity/authenticity not independently established",
+      "retrieval_method": "manual review of primary official web source; direct automated refresh unavailable",
+      "licence": "Factual specifications cited with attribution; no image/full-catalogue redistribution rights asserted"
+    },
+    {
+      "brand": "NSK",
+      "part": "6204",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "adapter": false,
+        "bore_mm": 20,
+        "outside_diameter_mm": 47,
+        "width_mm": 14
+      },
+      "source": "https://www.nsk.com/my-en/engineering/6204-apn.html",
+      "source_path": "reference_data/catalogue_sources/NSK_6204_reviewed_facts.txt",
+      "source_sha256": "ab58bf88c1b54015cddef18c8c33ce3d1a359627577eabb3ac97d977cc5d490a",
+      "checked_at": "2026-11-23",
+      "scope": "Exact manufacturer reference facts; physical identity/authenticity not independently established",
+      "retrieval_method": "manual review of primary official web source; direct automated refresh unavailable",
+      "licence": "Factual specifications cited with attribution; no image/full-catalogue redistribution rights asserted"
+    },
+    {
+      "brand": "SNR",
+      "part": "6204",
+      "label": "Bearing",
+      "subtype": "Single-row deep groove ball bearing",
+      "facts": {
+        "bearing_kind": "radial_ball",
+        "rows": 1,
+        "adapter": false,
+        "bore_mm": 20,
+        "outside_diameter_mm": 47,
+        "width_mm": 14
+      },
+      "source": "https://eshop.ntn-snr.com/en/product/6204-SNR/6204",
+      "source_path": "reference_data/catalogue_sources/SNR_6204_reviewed_facts.txt",
+      "source_sha256": "4fd50c8f93ed1b8773944f097328e3f53b8e34c1f6aae035b1d4358a0b8770ea",
+      "checked_at": "2026-11-23",
+      "scope": "Exact manufacturer reference facts; physical identity/authenticity not independently established",
+      "retrieval_method": "manual review of primary official web source; direct automated refresh unavailable",
+      "licence": "Factual specifications cited with attribution; no image/full-catalogue redistribution rights asserted"
+    }
+  ],
+  "fetch_errors": [
+    {
+      "brand": "NSK",
+      "part": "6203",
+      "source": "https://www.nsk.com/my-en/engineering/6203-apn.html",
+      "error": "405 Client Error: Not allowed for url: https://www.nsk.com/my-en/engineering/6203-apn.html"
+    },
+    {
+      "brand": "NSK",
+      "part": "6204",
+      "source": "https://www.nsk.com/my-en/engineering/6204-apn.html",
+      "error": "405 Client Error: Not allowed for url: https://www.nsk.com/my-en/engineering/6204-apn.html"
+    },
+    {
+      "brand": "NSK",
+      "part": "6205",
+      "source": "https://www.nsk.com/my-en/engineering/6205-apn.html",
+      "error": "405 Client Error: Not allowed for url: https://www.nsk.com/my-en/engineering/6205-apn.html"
+    },
+    {
+      "brand": "SNR",
+      "part": "6203",
+      "source": "https://eshop.ntn-snr.com/en/product/6203-SNR/6203",
+      "error": "HTTPSConnectionPool(host='eshop.ntn-snr.com', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "brand": "SNR",
+      "part": "6204",
+      "source": "https://eshop.ntn-snr.com/en/product/6204-SNR/6204",
+      "error": "Product specifications not present in response; not accepted"
+    },
+    {
+      "brand": "SNR",
+      "part": "6205",
+      "source": "https://eshop.ntn-snr.com/en/product/6205-SNR/6205",
+      "error": "Product specifications not present in response; not accepted"
+    },
+    {
+      "brand": "SNR",
+      "part": "6021",
+      "source": "https://eshop.ntn-snr.com/en/product/6021-SNR/6021",
+      "error": "HTTPSConnectionPool(host='eshop.ntn-snr.com', port=443): Read timed out. (read timeout=25)"
+    }
+  ]
+}

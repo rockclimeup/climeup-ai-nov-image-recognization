@@ -1,0 +1,241 @@
+LATEST NAME-REFERENCE LOOKUP UPDATE - 24 NOVEMBER 2026
+35 category profiles integrated into the existing enrichment pipeline; no part number required.
+86 tests passed. Explicit no-markings export fixture verified with 8 columns/no BOM and numbered image link.
+Actual nut-photo model prediction was Screw at 41.48%, and was correctly withheld by the >50% filter.
+This is a lookup improvement, not improved image-model accuracy or universal verified HSN coverage.
+Setup: PART_NAME_LOOKUP_SETUP.txt. Evidence: outputs/part_name_lookup/.
+
+LATEST TARIFF/CATALOGUE UPDATE - 23 NOVEMBER 2026
+1,554 scoped tariff items;36 enacted2026 replacement rows;18 rules;14 catalogue products/3 brands.
+Eight-column/no-BOM output preserved. Scope/currentness limits: REFERENCE_DATABASE_SETUP.txt.
+Actual verification: outputs/tariff_catalogue_update/. No full-project completion or universal HSN claim.
+
+LATEST USER UPDATE - 8-COLUMN COMPACT REPORT, NO BOM
+User confirmed BOM excluded. Current headers and verification: outputs/compact_report_update/.
+This supersedes the 23-column report format in the historical acceptance audit below.
+Arbitrary supported local image paths are accepted; recognition/HSN universality is not achieved.
+
+LATEST ACCEPTANCE AUDIT - 23 NOVEMBER 2026
+
+Current status: WORKING APPLICATION; PROJECT ACCEPTANCE INCOMPLETE.
+Final report: outputs/acceptance_audit/FINAL_ACCEPTANCE_REPORT.txt
+Current contract: exactly 23 columns; Product_Classification; NO BOM.
+Final family crop accuracy: 70.59% on 17 objects/9 public photos across seven families.
+Detection precision/recall: 35.29%/70.59%. The 90% family target is unmet.
+52 regression tests passed. Clean Python 3.13 install and real UI/pipeline verified.
+12 historical tariff entries checked; current product-specific HSN/GST verification incomplete.
+Python 3.11 absent/unverified. CAD models preserved without retraining.
+
+Everything below is historical development history, not the current acceptance statement.
+=======================================================================
+
+LATEST APPLICATION COMPLETION PASS - 23 NOVEMBER 2026
+This entry supersedes earlier pending-status statements for implemented features.
+
+User decisions
+  Download Grounding DINO.
+  Complete the application first; defer installing every proposed alternative model.
+
+Completed
+  Downloaded and cached Grounding DINO Tiny (689,359,096-byte weights).
+  Pinned detector and photo model revisions.
+  Integrated automatic detection, classification of individual regions, duplicate
+  suppression and saved annotations into the CLI and desktop workflows.
+  Added editable detector targets and thresholds.
+  Added removal of false detections and scrollable review details.
+  Added technical HSN subtype review (12 choices, 11 distinct codes), material checks,
+  expert override validation, official evidence URLs, reviewer identity/date/notes,
+  and explicit separation of application references from user attestations.
+  Added current official Budget 2026 corroboration for nuts and other screws/bolts.
+  Added mixed-schema report preservation and detector/classifier disagreement flags.
+  Added environment checker, explicit model-preparation utility and setup script.
+  Kept all reports free of BOM columns and worksheets.
+  Preserved existing notebooks, trained CAD checkpoints and older demos.
+
+Tests
+  13 regression tests passed.
+  Updated hidden desktop smoke test passed upload, preview, region selection,
+  result display, HSN dialog, result removal, review and Excel export.
+  A visible application window was inspected and a real gear prediction at 71.6%
+  was observed. Later threshold/details controls were tested through hidden-window
+  checks; full interactive acceptance across different displays remains unverified.
+  Dependency integrity check passed.
+  Both pinned model caches passed the offline environment check.
+
+Photo evaluation
+  Downloaded a fixed eight-photo Wikimedia set with author/license/source metadata.
+  Whole-image labels were fixed before inference for five evaluable photos.
+  CLIP matched all five labels (nut, bearing, two spring photos, washer).
+  This small convenience sample does not establish broad photograph accuracy.
+  Web images may have occurred in foundation-model pretraining.
+  Three multi-component assembly photos also produced automatic detection reports.
+  Detection outputs were used for development checks and prompt exploration,
+  so they are not an independent detector benchmark.
+
+Multi-object end-to-end sample
+  The seven-spring photograph was processed through CLI detection and Excel export.
+  With the recorded prompt, seven visible regions were detected.
+  CLIP classified five as Spring, one as Screw, and one as Bearing.
+  The two incorrect classes remain visible for review.
+  This is a real sample run, not a claim of general precision/recall or mAP.
+  Sample output: outputs/final_application/multiple_springs.xlsx.
+
+Remaining external and validation requirements
+  Full current tariff amendment coverage and item-specific applicability remain
+  unverified. Official current DGFT/India Code document fetches timed out.
+  The app supports recording expert verification, but does not validate linked
+  source contents. Expert confirmation requires actual technical specifications.
+  A large independently annotated photo benchmark and detector precision/recall
+  remain pending. False detections and classification errors were observed.
+  A new computer and other display/DPI combinations have not been tested.
+  SAM 2, RF-DETR, DINOv2, FAISS, PaddleOCR and vision-language description models
+  remain deferred per the application-first decision.
+
+Latest setup and usage: APPLICATION_SETUP.txt.
+
+
+EARLIER IMPLEMENTATION RECORD (historical)
+IMPLEMENTATION PLAN AND COMPLETION RECORD
+23 November 2026
+
+Priority 1 - Inspect and preserve existing work [completed]
+  Reviewed the attached requirements, notebook, existing demos, local model cache,
+  saved checkpoints and evaluation files.
+  Kept original notebook, model checkpoints, CAD demo and photo demo intact.
+  Reused photo_classifier.predict_photo and the cached CLIP ViT-B/32 weights.
+  No retraining or large model downloads were performed in this implementation.
+
+Priority 2 - Core photograph-to-report pipeline [completed]
+  product_pipeline.py handles orientation, validated region crops, classification,
+  review fields, batch processing, partial failures and atomic XLSX replacement.
+  Excel export uses openpyxl as a standalone Python application dependency.
+  Reports use a single Products worksheet and exclude BOM columns and worksheets.
+  User-provided strings are written as text to avoid formula execution.
+  Classification model provenance, relative CLIP scores and elapsed time are recorded.
+
+Priority 3 - HSN references [partially completed]
+  hsn_reference.py records five tariff candidates checked in a government-hosted
+  Customs Tariff Act schedule, with source URL, page and reference-check date.
+  Applicability requirements and known material remain explicit.
+  Ambiguous classes stay unresolved.
+  Full current-tariff verification, amendment coverage and product-specific classification
+  remain pending. User review does not automatically change this status to verified.
+  Tax rates and material grades are not assigned.
+
+Priority 4 - Desktop and command-line interfaces [completed]
+  steel_product_app.py adds batch selection, image preview, manual region selection,
+  background inference, per-result review and Excel save.
+  Start_Steel_Product_AI.cmd launches the desktop app from this directory.
+  product_pipeline.py is also the standalone command-line entry point.
+  Existing older demos remain separate.
+
+Priority 5 - Regression tests and real inference [completed within stated scope]
+  Six regression tests passed.
+  Hidden-window desktop smoke checks passed for upload, preview, region selection,
+  result display, review and Excel export; model inference was mocked in that GUI check.
+  Real CLIP inference and export were tested on 10 existing demo images.
+  Workbook was reopened and verified to contain 10 results and one Products worksheet.
+  Report layout was rendered with the bundled spreadsheet library and visually inspected.
+  The renderer wrote a readable PNG, though its process returned exit code 1.
+  The application export and workbook reopen succeeded independently.
+  Real command-line partial-failure execution is recorded separately in outputs/verified_run.
+
+Evaluation results
+  CLIP: 6/10 labels matched on the existing demonstration set.
+  This set contains one photo crop and nine CAD renders and was previously selected
+  for demonstration. It does not establish independent unseen-photograph accuracy.
+  The single photo crop was predicted as Hexagonal nut with a 77.6% CLIP score.
+  Dataset B existing Extra Trees checkpoint:
+    Held-out cache samples 3587; classes 25.
+    Accuracy 86.4511%; balanced accuracy 73.6540%; macro F1 75.0779%.
+    No retraining; existing feature-cache provenance and split disjointness were
+    not independently audited.
+  Full machine-readable results: outputs/verified_run/evaluation.json.
+
+Unresolved requirements and scope
+  - Current HSN amendments and product applicability are not fully verified.
+  - Automatic multi-object detection is not connected to the new application.
+    Multiple products can be processed through user-selected regions.
+  - SAM 2, RF-DETR, DINOv2, FAISS, PaddleOCR, Qwen VL and Florence-2 remain unintegrated.
+    They are not dependencies of the working photo-to-Excel path.
+  - Grounding DINO remains a notebook experiment; no additional detector was downloaded.
+  - CLIP ranks 10 classes and has no validated unknown-object rejection.
+  - CAD model accuracy cannot be applied to photograph classification.
+  - Broad independent real-photograph evaluation remains pending.
+  - Desktop callbacks were smoke-tested with a hidden window; interactive visual
+    acceptance on different screen sizes remains unverified.
+  - Setup on a clean computer remains unverified. The current local environment works.
+
+Delivery
+  Working local photo-to-Excel application and command-line workflow are implemented
+  and tested within the scope above. Full verified-HSN production readiness remains
+  incomplete for the documented reasons.
+  Setup: APPLICATION_SETUP.txt.
+  Example output: outputs/verified_run/sample_image_report.xlsx.
+
+Command-line verification result
+  Valid photo plus missing file produced a one-row Excel report, a one-entry
+  error sidecar and exit code 1. Reopened report and error contents passed checks.
+
+FINAL EXCEL SCHEMA CHANGE
+  Existing export_report now emits one Product_Classification worksheet with exactly
+  the requested 23 headers, in order, starting on row 1. Internal fields are filtered.
+  HSN codes remain text and unknown fields use explicit placeholders.
+  Identity-backed grouping and repeated-location deduplication control quantities.
+  Numbered companion images share the grouped Excel IDs; filenames hyperlink to them.
+  No model or inference configuration was changed for this report task.
+  Twenty regression tests and the desktop smoke check passed. Real model inference
+  produced a nut report and a controlled duplicate fixture grouped to quantity 2.
+  Full verification results: outputs/report_schema_verification/verification.json.
+
+AUTOMATIC DESKTOP WORKFLOW
+  Main actions reduced to Upload photos and Open Excel report. Detection,
+  classification, HSN candidates, grouping, annotations and report save start on upload.
+  Corrections/settings are hidden under Review & options; applied corrections autosave.
+  Zero detections trigger a clearly flagged whole-image candidate. Detector errors
+  remain explicit and partial failures do not interrupt the batch with error dialogs.
+  Fixed timer cleanup and removed Tk ownership from the background worker.
+  Eight new hidden desktop tests passed, alongside 20 existing regression checks.
+  A real-model automatic upload-to-report run passed with the 23-column schema.
+  It produced Hexagonal nut and a false Bolt detection; recognition accuracy was not
+  changed by this UI work and review remains necessary.
+  Verification: outputs/automatic_ui_verification.json.
+
+AUTOMATIC IMAGE EVIDENCE ENRICHMENT
+  Added local RapidOCR with cached ONNX models, estimated foreground colour,
+  high-confidence material marking interpretation and visual subtype candidates.
+  Automatic fields include visible markings, standard/part references when readable,
+  material candidates/assumptions, surface appearance, descriptions, category-based
+  applications and possible manufacturing routes.
+  The exact 23-column report and automatic upload/save workflow are preserved.
+  Twenty-eight non-UI regression checks and eight automatic UI tests passed.
+  A synthetic marking fixture read A2-70, DIN 933 and P/N TEST123.
+  A real supplier photograph read A2-70, and the full detector/classifier/OCR/export
+  run produced an A2-group stainless candidate for the bolt.
+  The detector also produced false washer/gear regions, which remain reviewable.
+  Exact alloy, actual manufacturing route, coating chemistry, heat-treatment
+  verification, GST and final HSN applicability are not certified from appearance.
+  One additional supplier image returned HTTP 403 and was not used.
+  OCR's older package did not support Python 3.13. The compatible RapidOCR version
+  was installed with an isolated OpenCV dependency to avoid the active DLL lock.
+  Environment dependency checks pass.
+  Tests: test_image_enrichment.py; real integration: verify_image_enrichment.py.
+  Output: outputs/image_enrichment_verification/real_marked_bolt_report.xlsx.
+
+NINE-COLUMN REPORT UPDATE - 23 NOVEMBER 2026
+  The latest user request replaces the prior 23-column schema and reinstates BOM.
+  The exporter writes exactly nine combined columns in the requested order on one
+  Product_Classification worksheet. Original evidence fields remain internal.
+  Item/location cells link to matching numbered annotations.
+  Product names retain visible standard/part references; descriptions retain visible
+  features/markings and application/assembly information where available.
+  Manufacturing and material fields include treatment and input-form uncertainty.
+  BOM retains supplied per-piece components/quantities and detected quantity.
+  Unknown or hidden assembly composition is explicitly undetermined.
+  HSN remains text, combining code, tariff description, GST, reason and verification.
+  Confidence is a transparent High/Medium/Low rule-based report tier, not a probability.
+  Thirty-two regression tests and eight automatic desktop tests passed.
+  A live Grounding DINO/CLIP/OCR/export run passed. A duplicate fixture grouped to
+  one product row with detected quantity 2 and both image annotations numbered 1.
+  Sample outputs: outputs/nine_column_verification/nut_report.xlsx and grouped_nuts.xlsx.
+  Earlier workbooks are preserved in their historical formats.

@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "source_scope": "Bounded engineering-component rules paraphrased from official tariff headings and notes. Does not implement all legal rulings, exemptions, GIR2-5 or every end-use exception. No rule proves photograph authenticity.",
+  "rules": [
+    {
+      "id": "steel_nut",
+      "label": "Hexagonal nut",
+      "code": "73181600",
+      "requires": {
+        "material_group": "iron_or_steel"
+      },
+      "reason": "Iron/steel threaded nut; general-use fastener classification is considered before a vehicle-parts heading.",
+      "priority": 10,
+      "nearest_alternative": "Other material fasteners require a different chapter.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "steel_bolt",
+      "label": "Bolt",
+      "code": "73181500",
+      "requires": {
+        "material_group": "iron_or_steel",
+        "screw_kind": "other_screw_or_bolt"
+      },
+      "reason": "Other iron/steel screws and bolts; special wood/self-tapping/coach categories must be excluded.",
+      "priority": 10,
+      "nearest_alternative": "73181400 self-tapping screws; 73181200 wood screws.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "steel_self_tapping",
+      "label": "Screw",
+      "code": "73181400",
+      "requires": {
+        "material_group": "iron_or_steel",
+        "screw_kind": "self_tapping"
+      },
+      "reason": "Confirmed self-tapping iron/steel screw.",
+      "priority": 10,
+      "nearest_alternative": "73181500 other screws/bolts.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "steel_plain_washer",
+      "label": "Washer",
+      "code": "73182200",
+      "requires": {
+        "material_group": "iron_or_steel",
+        "washer_kind": "plain"
+      },
+      "reason": "Confirmed plain iron/steel washer.",
+      "priority": 10,
+      "nearest_alternative": "73182100 spring/lock washers.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "steel_lock_washer",
+      "label": "Washer",
+      "code": "73182100",
+      "requires": {
+        "material_group": "iron_or_steel",
+        "washer_kind": "spring_or_lock"
+      },
+      "reason": "Confirmed spring/lock iron/steel washer.",
+      "priority": 10,
+      "nearest_alternative": "73182200 other washers.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "steel_rivet",
+      "label": "Rivet",
+      "code": "73182300",
+      "requires": {
+        "material_group": "iron_or_steel"
+      },
+      "reason": "Confirmed iron/steel rivet; exclude threaded fasteners.",
+      "priority": 10,
+      "nearest_alternative": "",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "helical_steel_spring",
+      "label": "Spring",
+      "code": "73202000",
+      "requires": {
+        "material_group": "iron_or_steel",
+        "spring_kind": "helical"
+      },
+      "reason": "Confirmed helical iron/steel spring, distinguished from leaf springs.",
+      "priority": 15,
+      "nearest_alternative": "",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "radial_ball_small",
+      "label": "Bearing",
+      "code": "84821020",
+      "requires": {
+        "bearing_kind": "radial_ball",
+        "adapter": false,
+        "bore_mm": {
+          "gt": 0,
+          "lte": 50
+        }
+      },
+      "reason": "Radial ball bearing other than adapter type; exact bore interval determines the eight-digit tariff item.",
+      "priority": 20,
+      "nearest_alternative": "Adapter bearings 84821011/12/13, thrust bearings 84821051/52/53 and roller bearings use other items.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "radial_ball_medium",
+      "label": "Bearing",
+      "code": "84821030",
+      "requires": {
+        "bearing_kind": "radial_ball",
+        "adapter": false,
+        "bore_mm": {
+          "gt": 50,
+          "lte": 100
+        }
+      },
+      "reason": "Radial ball bearing other than adapter type; exact bore interval determines the eight-digit tariff item.",
+      "priority": 20,
+      "nearest_alternative": "Adapter bearings 84821011/12/13, thrust bearings 84821051/52/53 and roller bearings use other items.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "radial_ball_large",
+      "label": "Bearing",
+      "code": "84821040",
+      "requires": {
+        "bearing_kind": "radial_ball",
+        "adapter": false,
+        "bore_mm": {
+          "gt": 100
+        }
+      },
+      "reason": "Radial ball bearing other than adapter type; exact bore interval determines the eight-digit tariff item.",
+      "priority": 20,
+      "nearest_alternative": "Adapter bearings 84821011/12/13, thrust bearings 84821051/52/53 and roller bearings use other items.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "plain_shaft_bearing",
+      "label": "Bushing",
+      "code": "84833000",
+      "requires": {
+        "function": "plain_shaft_bearing"
+      },
+      "reason": "A bushing is classified here only when its function as a plain shaft bearing is established.",
+      "priority": 20,
+      "nearest_alternative": "A generic spacer or sleeve is not automatically a plain shaft bearing.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "separate_gear",
+      "label": "Gear",
+      "code": "84839000",
+      "requires": {
+        "presentation": "separate_transmission_wheel"
+      },
+      "reason": "Separately presented toothed transmission wheel, not a complete gearing/gearbox assembly.",
+      "priority": 20,
+      "nearest_alternative": "84834000 gearing assemblies; vehicle-specific exclusions must also be checked.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "gearing_assembly",
+      "label": "Gear",
+      "code": "84834000",
+      "requires": {
+        "presentation": "gearing_assembly"
+      },
+      "reason": "Confirmed gearing/gearbox assembly rather than a separately presented wheel.",
+      "priority": 20,
+      "nearest_alternative": "84839000 separately presented transmission elements.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "roller_chain",
+      "label": "Roller chain",
+      "code": "73151100",
+      "requires": {
+        "material_group": "iron_or_steel",
+        "chain_kind": "roller"
+      },
+      "reason": "Confirmed iron/steel roller chain; parts-of-general-use priority considered.",
+      "priority": 10,
+      "nearest_alternative": "Other chain construction or separate parts require another subheading.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "stainless_threaded_elbow",
+      "label": "Pipe elbow",
+      "code": "73072200",
+      "requires": {
+        "material_group": "stainless_steel",
+        "connection": "threaded",
+        "function": "pipe_fitting"
+      },
+      "reason": "Confirmed stainless-steel threaded elbow/bend/sleeve fitting.",
+      "priority": 15,
+      "nearest_alternative": "Cast fittings, non-stainless fittings and butt-welding fittings differ.",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "stainless_pipe_flange",
+      "label": "Flange",
+      "code": "73072100",
+      "requires": {
+        "material_group": "stainless_steel",
+        "function": "pipe_fitting"
+      },
+      "reason": "Confirmed stainless-steel pipe flange, not an unspecified forged or automotive flange.",
+      "priority": 15,
+      "nearest_alternative": "",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "alloy_steel_cast_article",
+      "label": "Casting",
+      "code": "73259920",
+      "requires": {
+        "material_group": "alloy_steel",
+        "manufacture": "cast",
+        "function": "other_cast_article"
+      },
+      "reason": "Other alloy-steel cast article only after excluding specifically classified machinery/vehicle parts.",
+      "priority": 80,
+      "nearest_alternative": "",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    },
+    {
+      "id": "stainless_cast_article",
+      "label": "Casting",
+      "code": "73259930",
+      "requires": {
+        "material_group": "stainless_steel",
+        "manufacture": "cast",
+        "function": "other_cast_article"
+      },
+      "reason": "Other stainless-steel cast article only after excluding specifically classified parts.",
+      "priority": 80,
+      "nearest_alternative": "",
+      "legal_basis": [
+        "GRI 1 and 6",
+        "Section XV Note 2 / Section XVI Note 2 / Section XVII Note 2 as applicable"
+      ]
+    }
+  ]
+}

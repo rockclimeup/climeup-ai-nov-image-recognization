@@ -1,0 +1,83 @@
+PERSISTENT SHARED REPORT: outputs/product_classification.xlsx.
+New uploads and reopened app sessions use the same workbook. Internal history is
+outputs/product_classification.records.sqlite3; keep it with the project.
+The recent Hex nut.JPG and SKF6205 saved results were recovered into this file.
+Older automatic_reports files remain preserved historical snapshots.
+If Excel locks the workbook, accepted results remain in local history and saving
+retries automatically after the workbook is closed. Rejected scores are listed
+under Review & options > View processing issues, not added as product rows.
+
+UNMARKED PART NAME LOOKUP: see PART_NAME_LOOKUP_SETUP.txt.
+35 category profiles provide subtype options, application estimates and source-checked HSN alternatives without a part number.
+Strict >50% prediction policy retained. Eight columns, no BOM. Existing trained models preserved.
+
+NEW TARIFF/CATALOGUE DATABASE: see REFERENCE_DATABASE_SETUP.txt.
+Automatic OCR -> manufacturer/shared-designation reference -> technical rules -> source-backed HSN candidate.
+Database: reference_data/classification.sqlite3. Currentness is scoped, not a complete legal tariff certification.
+
+CURRENT REPORT: exactly 6 columns, NO BOM.
+Item No. and Image Location | Product Family and Name | Description | Raw Material | HSN Code | Confidence
+Quantity and evidence are retained inside these fields.
+Upload any supported local photograph; no filename match or paired CAD is required.
+Supported picker formats: PNG, JPG/JPEG, WEBP, BMP, TIF/TIFF, GIF, AVIF, PPM. Animated/multipage files use the first frame. HEIC is not verified/supported by the current installation.
+HSN entries are candidates unless product applicability/current source verification is established. Universal recognition and correct HSN for every arbitrary image are NOT demonstrated.
+
+RUN THE WORKING APPLICATION
+
+PowerShell:
+Set-Location -LiteralPath 'C:\Users\bmkar\Desktop\Steel_Product_AI_Project'
+.\.venv\Scripts\python.exe steel_product_app.py
+
+Or double-click Start_Steel_Product_AI.cmd in the project folder.
+
+1. Click Upload photos and select an image.
+2. Wait for automatic detection, classification, independent checks, OCR and export.
+3. Click Open Excel report. Exactly one Product_Classification sheet with 6 columns is generated.
+4. Item Number links to the image carrying matching numbered boxes. Quantity Detected records reliable grouping.
+5. Read Confidence Reason and HSN Verification Status. Unknown materials, codes and GST are deliberately unresolved.
+6. Review & options is optional; no manual extraction/spreadsheet editing is required for the automatic path.
+7. Wrong/extra boxes are possible. This is not a production-accuracy or verified-tax demonstration.
+
+DEMONSTRATION INPUT (licensed, with visible OCR markings)
+public_photo_data\024_Bearing.jpg
+Ground truth: one bearing. The detector can also return an incorrect inner region. Do not call that another real product.
+
+PREDICTABLE OUTPUTS
+GUI: outputs\automatic_reports\<run-id>\product_classification.xlsx with numbered companion PNGs.
+Acceptance evidence: outputs\acceptance_audit\
+
+COMMAND-LINE PROCESSING
+.\.venv\Scripts\python.exe product_pipeline.py public_photo_data\024_Bearing.jpg --detect --output outputs\demo_report.xlsx
+
+EXISTING CACHES
+.model_cache\hub: pinned CLIP, Grounding DINO and Florence checkpoints.
+.model_cache\ocr: three OCR ONNX weights and models.json.
+No model download occurs during normal inference. Keep reference_data and official-source evidence with the project.
+
+SETUP ON ANOTHER WINDOWS MACHINE
+Python 3.13.5 was actually tested; the specified Python 3.11 runtime was absent and is unverified.
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements_application.lock.txt
+.\.venv\Scripts\python.exe check_environment.py
+If caches were not copied, explicitly prepare only the required models:
+.\.venv\Scripts\python.exe prepare_models.py --download-photo --download-detector
+.\.venv\Scripts\python.exe prepare_independent_model.py
+.\.venv\Scripts\python.exe prepare_ocr.py
+Alternatively: .\setup_application.ps1 -PythonVersion 3.13 -DownloadModels
+The setup script defaults to 3.11 for the requested environment; it reports clearly if that interpreter is absent.
+The lock records Windows/Python 3.13 versions, not a proven Python 3.11 installation.
+
+REPRODUCE CHECKS
+.\.venv\Scripts\python.exe -m unittest test_product_pipeline test_detection_pipeline test_report_schema test_image_enrichment test_ui_automation test_acceptance test_evaluation_metrics -v
+.\.venv\Scripts\python.exe evaluate_real_photos.py
+.\.venv\Scripts\python.exe evaluate_consensus.py
+.\.venv\Scripts\python.exe evaluate_subtypes.py
+.\.venv\Scripts\python.exe verify_real_ocr.py
+.\.venv\Scripts\python.exe verify_report_workflow.py
+.\.venv\Scripts\python.exe verify_new_workflow.py
+.\.venv\Scripts\python.exe verify_automatic_ui.py public_photo_data\024_Bearing.jpg
+.\.venv\Scripts\python.exe verify_cad_checkpoints.py
+
+CAD verification additionally uses the existing scikit-learn/joblib environment. It does not retrain models.
+Evaluation uses frozen labels. Do not regenerate reference/test assignments based on predictions.
+No BOM is generated. Historical reports and the source backup are retained for preservation, not current report templates.
